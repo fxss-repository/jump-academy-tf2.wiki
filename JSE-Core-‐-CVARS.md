@@ -1,3 +1,4 @@
+CVAR List (Default VAR's attached): 
 ```SourcePawn
 - jse_core_block_sounds - Sounds to block;
 - jse_core_block_blood - Block blood effects;
