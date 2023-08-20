@@ -2,7 +2,7 @@
 
 This is where the documentation for each plugin will be located in the future.
 
-- Reserved
+- [JSE Core CVARS](https://github.com/LapplandBro/Jump_Academy_Mode/wiki/JSE-Core-‐-CVARS)
 - Reserved
 - Reserved
 - Reserved
