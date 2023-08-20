@@ -1,3 +1,4 @@
+CVAR List (Default VAR's attached):
 ```
 - jse_foresight_duration - Foresight max duration (in sec);
 - jse_foresight_turn_ratio - Foresight mouse-to-angle turn ratio;
